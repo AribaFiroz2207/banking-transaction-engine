@@ -1,0 +1,6 @@
+classpath:C:\Users\intel 2023\.m2\repository\com\mysql\mysql-connector-j\8.4.0\mysql-connector-j-8.4.0.jar	2533399:1795945811472
+classpath:C:\Users\intel 2023\.m2\repository\com\google\protobuf\protobuf-java\3.25.1\protobuf-java-3.25.1.jar	1875070:1795945812726
+classpath:C:\Users\intel 2023\.m2\repository\com\zaxxer\HikariCP\5.1.0\HikariCP-5.1.0.jar	161840:1795945811904
+classpath:C:\Users\intel 2023\.m2\repository\org\slf4j\slf4j-api\1.7.36\slf4j-api-1.7.36.jar	41125:1775143336758
+classpath:C:\Users\intel 2023\.m2\repository\ch\qos\logback\logback-classic\1.5.6\logback-classic-1.5.6.jar	293697:1795945812326
+classpath:C:\Users\intel 2023\.m2\repository\ch\qos\logback\logback-core\1.5.6\logback-core-1.5.6.jar	609942:1795945812693
